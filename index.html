@@ -1,0 +1,135 @@
+# <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carter - Elite Car Detailing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #1a1a1a;
+            border-bottom: 2px solid #e50914;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e50914;
+            letter-spacing: 2px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #e50914;
+        }
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #cccccc;
+        }
+        .btn {
+            background-color: #e50914;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #b20710;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 60px 20px;
+            background-color: #181818;
+            text-align: center;
+        }
+        .feature-box {
+            max-width: 300px;
+        }
+        .feature-box h3 {
+            color: #e50914;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a1a1a;
+            color: #777777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CARTER</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Ultimate Car Care & Detailing</h1>
+        <p>Give your vehicle the shine and protection it truly deserves.</p>
+        <a href="#" class="btn">Book a Service</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <h3>Foam Wash</h3>
+            <p>Deep cleaning formula that removes dirt without scratching your paintwork.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Ceramic Coating</h3>
+            <p>Long-lasting hydrophobic protection against UV rays, dust, and minor scratches.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Interior Detailing</h3>
+            <p>Complete vacuuming, leather conditioning, and deep stain removal.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Carter Detailing. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
